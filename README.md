@@ -1,4 +1,4 @@
-# Bubble‑Resilient Portfolio (AI, Crypto, Private Credit) Notebook (2026–2030)
+# Market-Risk-Detection-Early-Warning-System & Bubble‑Resilient Portfolio (AI, Crypto, Private Credit) Notebook (2026–2030)
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE)
